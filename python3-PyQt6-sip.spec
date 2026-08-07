@@ -2,13 +2,13 @@
 Summary:	The sip module support for PyQt6
 Summary(pl.UTF-8):	Obsługa PyQt6 dla modułu sip
 Name:		python3-%{module}
-Version:	13.11.1
+Version:	13.12.0
 Release:	1
 License:	BSD
 Group:		Libraries/Python
 #Source0Download: https://pypi.org/simple/pyqt6-sip/
 Source0:	https://files.pythonhosted.org/packages/source/p/pyqt6_sip/pyqt6_sip-%{version}.tar.gz
-# Source0-md5:	a62d2689b4fbd6128e28b63643ddb708
+# Source0-md5:	e70c834f09f185e4b2dd313224973c5f
 URL:		https://www.riverbankcomputing.com/software/sip/
 BuildRequires:	python3-devel >= 1:3.10
 BuildRequires:	python3-setuptools >= 1:75.8.1
